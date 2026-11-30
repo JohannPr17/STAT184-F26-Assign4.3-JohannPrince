@@ -1,0 +1,25 @@
+
+
+directory_metadata
+
+STAT184-F26-Assign4.3-JohannPrince
+----------------------------------
+
+This assignment contains the assignment work for Assignment 4.3. Overall, the assignment contains 7 files, 3 of which are contained
+in 2 folders.
+
+/code - A folder which contains the analysis quarto code for the project. It contains 2 files: 4.1.qmd and .gitkeep
+/data - A folder which contains the local data files used by the analysis. It contains '.gitkeep'. The dataset, 'berkeley_dataset.csv', 
+is stored here locally, but is not tracked by Git.
+DS-Store - A file which is local to MacOs systems.
+gitattributes - A configuraiton file used to tell Git how to handle line endings and file types in this repo.
+gitignore - A configuration file which tells Git which files to ignore when commiting and pushing new files. An example of this is the Berkley dataset.
+README - A documentation file which describes the repository and its structure
+
+code/.gitkeep - A placeholder file which tells Git to keep the folder in the repo.
+code/4.1.qmd - A quarto file which holds data analysis for a Berkley Admissions Dataset and allows a user to see a full analysis report.
+data/.gitkeep - A placeholder file which tells Git to keep the folder in the repo.
+
+Purpose of Folders:
+code/ - Seperates the code from the raw data, so the work is easy to find and return
+data/ - This is where the raw data input lives. Some of the files are left out of the version control due to size. Anyone who accesses this repo may need to gain access to the dataset by themselves.
