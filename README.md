@@ -18,10 +18,6 @@ For the introduction I added a photo of Sather Tower with a credit in the captio
 
 Overall, men were admitted at a higher rate than women(44% vs 35%). When I looked at each major separately, the picture changed and  I found that the admission rate depended much more on the major than on the gender. Major A admitted about 73% of applicants and Major F only about 7%. Men applied more to Majors A and B, while women applied more to harder majors like Major C.
 
-Figure 4 shows the difference between the male and female admission rate in each major.
-
-Difference between Men and Female Admission Rates by Major
-
 Women had the higher rate in 4 of the 8 groups(A, B, D, and F) and men had the higher rate in the other three(C, E, and Other). The biggest gap was in Major A, where women were about ten percentage points ahead. All the other gaps were within about 5 percentage points, and they go both ways. Based on this data, gender does not seem to have a consistent effect on the chance of getting in within a major. We only compared rates and did not run a statistical test, and the "Other" group combines many majors, so these results have limits.
 
 Overall, in this assignment, I learned how to turn an R script into a Quarto document that renders to a PDF. I learned to use named chunks, chunk options, cross-references, in-line code and a code appendix. I also learned that problems like a missing LaTeX install or a missing file path will always hurt the rendering process as well and these should be checked for the document to render. 
