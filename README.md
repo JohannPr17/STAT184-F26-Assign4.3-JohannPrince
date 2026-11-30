@@ -20,7 +20,7 @@ Overall, men were admitted at a higher rate than women(44% vs 35%). When I looke
 
 Figure 4 shows the difference between the male and female admission rate in each major.
 
-Difference between Men and Female Admission Rates by Major{width = 90%}
+Difference between Men and Female Admission Rates by Major
 
 Women had the higher rate in 4 of the 8 groups(A, B, D, and F) and men had the higher rate in the other three(C, E, and Other). The biggest gap was in Major A, where women were about ten percentage points ahead. All the other gaps were within about 5 percentage points, and they go both ways. Based on this data, gender does not seem to have a consistent effect on the chance of getting in within a major. We only compared rates and did not run a statistical test, and the "Other" group combines many majors, so these results have limits.
 
